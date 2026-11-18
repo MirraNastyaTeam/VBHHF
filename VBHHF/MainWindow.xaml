@@ -1,0 +1,39 @@
+﻿<Window x:Class="VBHHF.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:VBHHF"
+        mc:Ignorable="d"
+                Title="Автоконструктор автомобилей"
+        Height="650"
+        Width="1000">
+
+    <Grid Background="#F3F5F9">
+        <Border Background="White"
+                CornerRadius="20"
+                Padding="25"
+                Margin="40">
+
+            <StackPanel Orientation="Vertical">
+
+                <TextBlock
+                    Text="Добро пожаловать в автоконфигуратор!"
+                    FontSize="30"
+                    HorizontalAlignment="Center"
+                    Foreground="#172B4D"
+                    FontWeight="Bold"
+                    Margin="10,20,10,30"/>
+                <StackPanel Orientation="Horizontal" HorizontalAlignment="Center">
+                    <Button Content="1.Модель" Foreground="#172B4D" Click="ModelButton_Click" Background="#EAF0F8" Height="40" Width="110" FontSize="14" Padding="10" Margin="0,0,20,20" />
+                    <Button Content="2.Цвет" Foreground="#172B4D" Click="ColorButton_Click" Background="#EAF0F8" Height="40" Width="110" FontSize="14" Padding="10" Margin="0,0,20,20"/>
+                    <Button Content="3.Опции" Foreground="#172B4D" Click="OpciiButton_Click" Background="#EAF0F8" Height="40" Width="110" FontSize="14" Padding="10" Margin="0,0,20,20"/>
+                    <Button Content="4.Кредит" Foreground="#172B4D" Click="CreditButton_Click" Background="#EAF0F8" Height="40" Width="110" FontSize="14" Padding="10" Margin="0,0,20,20"/>
+                    <Button Content="5.Заявка" Foreground="#172B4D" Click="ZayavkaButton_Click" Background="#EAF0F8" Height="40" Width="110" FontSize="14" Padding="10" Margin="0,0,20,20"/>
+                </StackPanel>
+                <Frame x:Name="MainFrame"/>
+            </StackPanel>
+        </Border>
+    </Grid>
+
+</Window>
